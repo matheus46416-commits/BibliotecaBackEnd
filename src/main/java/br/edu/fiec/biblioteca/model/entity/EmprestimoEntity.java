@@ -13,9 +13,11 @@ public class EmprestimoEntity {
     @Id
     @GeneratedValue
     private long id;
-    @Basic
+    @Column
     private String Situacao;
+    @Column
     private Integer dataEmprestimo;
+    @Column
     private Integer dataDevolucao;
     @OneToOne
     private ClienteEntity cliente;
