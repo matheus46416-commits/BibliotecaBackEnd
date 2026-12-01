@@ -19,9 +19,16 @@ public class LivroEntity {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     long id;
 
-    @Basic
+    @Column
     Boolean disponivel = true;
-    String titulo,autor,genero,isbn;
+    @Column
+    String titulo;
+    @Column
+    String autor;
+    @Column
+    String genero;
+    @Column
+    String isbn;
 
     public LivroEntity(LivroDTO livroDTO){
         setTitulo(livroDTO.getTitulo());
