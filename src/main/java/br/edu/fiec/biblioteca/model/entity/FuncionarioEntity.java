@@ -18,8 +18,10 @@ public class FuncionarioEntity {
     @Id
     @GeneratedValue
     private Integer id;
-    @Basic
-    private String nome,residencia;
+    @Column
+    private String nome;
+    @Column
+    private String residencia;
     @Column (unique = true,nullable = false)
     private Integer cpf,telefone;
     @Column (unique = true, nullable = false)
