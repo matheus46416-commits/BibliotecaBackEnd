@@ -13,8 +13,13 @@ public class ClienteEntity {
     @Id
     @GeneratedValue
     private long id;
-    @Basic
-    private String nome,reputacao,residencia;
+    @Column
+    private String nome;
+    @Column
+    private String reputacao;
+    @Column
+    private String residencia;
+    @Column
     private Integer telefone;
     @Column (unique = true, nullable = false)
     private String email;
